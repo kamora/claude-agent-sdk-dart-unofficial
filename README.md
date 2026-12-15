@@ -35,7 +35,7 @@ Not on pub.dev yet; depend on the repository:
 ```yaml
 dependencies:
   claude_agent_sdk_unofficial:
-    git: https://github.com/hacpaka/claude-agent-sdk-dart-unofficial.git
+    git: https://github.com/kamora/claude-agent-sdk-dart-unofficial.git
 ```
 
 ## One prompt

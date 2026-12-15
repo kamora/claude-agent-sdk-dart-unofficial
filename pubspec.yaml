@@ -3,8 +3,8 @@ description: >-
   Unofficial Dart port of the Claude Agent SDK for Python. Drives an installed Claude Code CLI over its stream-json
   protocol. Not affiliated with or endorsed by Anthropic.
 version: 0.1.0
-repository: https://github.com/hacpaka/claude-agent-sdk-dart-unofficial
-issue_tracker: https://github.com/hacpaka/claude-agent-sdk-dart-unofficial/issues
+repository: https://github.com/kamora/claude-agent-sdk-dart-unofficial
+issue_tracker: https://github.com/kamora/claude-agent-sdk-dart-unofficial/issues
 topics:
   - claude
   - agents
